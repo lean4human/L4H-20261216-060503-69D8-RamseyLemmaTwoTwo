@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "分数相等仍可使用。两个端点相同被明确排除。",
+      "clause": "full-claim",
+      "conclusion": "距离至多中点权重两倍加 尺度倒数的两倍，方向与原式一致。",
+      "definitions": "分数为出质量减入质量，右侧中点同时满足两条指定方向的弧。",
+      "dependencies": "对称差和二步路使用同一实权重函数。",
+      "hypotheses": "正尺度和逐点质量上限与第 4 页相同。",
+      "nonvacuity": "等权三圈中每个点同分，可在两个方向应用。",
+      "quantifiers": "任取同一权重下满足弱降序的两个不同顶点。",
+      "scope_and_credit": "Ai、Shi、Yuster 引理 2.2，含端点误差。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "625e86b91ae916c26cf4ab408667110202c253f07b9c6bdc9aed4672c81fdb2a",
+  "repository": "lean4human/L4H-20261216-060503-69D8-RamseyLemmaTwoTwo",
+  "reviewer_operation": "site-review-9D9c-XClBXn0AyBjaiJ6868Aw3332jrp_XppFKEwA-0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 5 页引理 2.2 用分数之差控制出邻域质量差，经过中点的有向二步路必须从高分点指向低分点。 距离虽对称，右端二步路集合有指定方向，球质量估计无法替代。",
+  "source_digest": "6405444ef79dc423e2247dfb9052835d8d0ac645ab1326a0acc3ecfca4beb496",
+  "target_id": "proposition"
+}
